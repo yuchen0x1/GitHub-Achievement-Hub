@@ -41,7 +41,7 @@
     "test-exclude": {
       "glob": "10.5.0"
     },
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.10"
   },
   "devDependencies": {
     "concurrently": "10.0.7",
